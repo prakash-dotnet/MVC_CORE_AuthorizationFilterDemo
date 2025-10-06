@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC_CORE_AuthorizationFilterDemo", "MVC_CORE_AuthorizationFilterDemo\MVC_CORE_AuthorizationFilterDemo.csproj", "{FE37251F-2F76-49A5-B38A-FEB5B1E450F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE37251F-2F76-49A5-B38A-FEB5B1E450F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE37251F-2F76-49A5-B38A-FEB5B1E450F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE37251F-2F76-49A5-B38A-FEB5B1E450F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE37251F-2F76-49A5-B38A-FEB5B1E450F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1E9D226A-9731-4EBC-86EB-94CEB6DDD78E}
+	EndGlobalSection
+EndGlobal
